@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112f30">
+  <meta name="description" content="Start with a tricycle, pick up riders, and build a transport fleet on Philippine-inspired roads in Jypnee Boss for iPhone.">
+  <meta property="og:title" content="Jypnee Boss">
+  <meta property="og:description" content="Drive the barangay. Build your fleet.">
+  <meta property="og:image" content="https://srikanth-ad.github.io/jypnee-boss-site/marketing-drive.webp">
+  <meta property="og:url" content="https://srikanth-ad.github.io/jypnee-boss-site/">
+  <link rel="canonical" href="https://srikanth-ad.github.io/jypnee-boss-site/">
+  <link rel="icon" href="./marketing-icon.png" type="image/png">
+  <title>Jypnee Boss | Drive the barangay</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #112f30;
+      --deep: #0e272a;
+      --surface: #173b3c;
+      --cream: #f9efd6;
+      --muted: #b9d0c5;
+      --gold: #ffce6c;
+      --edge: #3b605a;
+      --shell: 72rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--deep);
+      color: var(--cream);
+      font: 1rem/1.6 "Avenir Next", Avenir, system-ui, sans-serif;
+    }
+
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; text-underline-offset: .24em; }
+    a:focus-visible, video:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1, h2, h3 { line-height: 1.07; text-wrap: balance; }
+    h2 { font-size: clamp(2.4rem, 6vw, 4.5rem); letter-spacing: -.06em; }
+    p { text-wrap: pretty; }
+
+    .shell { width: min(var(--shell), 100% - 3rem); margin-inline: auto; }
+    .skip {
+      position: absolute;
+      top: .75rem;
+      left: .75rem;
+      z-index: 5;
+      transform: translateY(-200%);
+    }
+    .skip:focus { transform: translateY(0); }
+    .site-head { background: var(--ink); border-bottom: 1px solid var(--edge); }
+    .nav, .mark, .nav-links, .actions, .footer-links {
+      display: flex;
+      align-items: center;
+    }
+    .nav { justify-content: space-between; flex-wrap: wrap; gap: .65rem 1rem; padding-block: .9rem; }
+    .mark { gap: .65rem; text-decoration: none; font-weight: 800; letter-spacing: -.02em; }
+    .mark img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+    .nav-links { gap: clamp(.85rem, 3vw, 2rem); }
+    .nav-links a { text-decoration: none; color: var(--muted); font-weight: 600; }
+    .nav-links a:hover, .footer-links a:hover { color: var(--gold); }
+
+    .hero {
+      background: radial-gradient(ellipse at 76% 35%, #2b6b5f 0, #153d3d 47%, var(--ink) 82%);
+      border-bottom: 1px solid var(--edge);
+      overflow: hidden;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr minmax(17rem, .82fr);
+      align-items: center;
+      gap: clamp(2rem, 7vw, 6rem);
+      padding-block: clamp(2.8rem, 8vw, 6rem);
+    }
+    .platform {
+      display: inline-block;
+      margin-bottom: .85rem;
+      color: var(--gold);
+      font-weight: 750;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+      font-size: .875rem;
+    }
+    h1 {
+      font-size: clamp(3.25rem, 7.6vw, 7.25rem);
+      font-weight: 900;
+      letter-spacing: -.075em;
+      line-height: .94;
+    }
+    .hero-line {
+      margin-top: 1.15rem;
+      color: var(--gold);
+      font-size: clamp(1.3rem, 3vw, 2.25rem);
+      font-weight: 750;
+      letter-spacing: -.04em;
+      line-height: 1.15;
+    }
+    .intro { max-width: 36ch; margin-top: .85rem; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.26rem); }
+    .actions { flex-wrap: wrap; gap: .65rem 1rem; margin-top: 1.55rem; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 3rem;
+      border-radius: .7rem;
+      padding: .62rem 1.06rem;
+      background: var(--gold);
+      color: var(--deep);
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .button:hover { background: #ffe4a0; }
+    .route-link { color: var(--cream); font-weight: 650; }
+    .hero-view {
+      max-width: 29rem;
+      width: 100%;
+      justify-self: center;
+      padding: .48rem;
+      border: 1px solid #77a89c;
+      border-radius: 1.5rem;
+      background: #0e272a;
+      box-shadow: 0 1.5rem 3.5rem #061d1e88;
+    }
+    .hero-view img {
+      width: 100%;
+      aspect-ratio: 5 / 6;
+      object-fit: cover;
+      object-position: 50% 48%;
+      border-radius: 1.05rem;
+    }
+
+    .feature-section, .video-section { padding-block: clamp(3.5rem, 8vw, 6.75rem); }
+    .section-copy { max-width: 36rem; margin-top: .85rem; color: var(--muted); font-size: 1.13rem; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.15rem;
+      margin-top: 2rem;
+    }
+    .feature {
+      background: var(--surface);
+      border: 1px solid var(--edge);
+      border-radius: 1.25rem;
+      overflow: hidden;
+    }
+    .feature-copy { padding: 1.15rem; }
+    .feature h3 { font-size: 1.65rem; letter-spacing: -.05em; }
+    .feature p { margin-top: .5rem; color: var(--muted); }
+    .feature figure {
+      background: #123132;
+      display: grid;
+      place-items: center;
+      padding: 1.1rem;
+      border-top: 1px solid var(--edge);
+    }
+    .feature img {
+      width: min(100%, 13.5rem);
+      height: auto;
+      border-radius: .8rem;
+      border: 1px solid #506d64;
+    }
+
+    .video-section { background: var(--ink); border-block: 1px solid var(--edge); }
+    .video-layout {
+      display: grid;
+      grid-template-columns: 1fr minmax(14rem, .66fr);
+      align-items: center;
+      gap: clamp(2rem, 7vw, 7rem);
+    }
+    video {
+      width: min(100%, 18rem);
+      max-height: 74svh;
+      aspect-ratio: 886 / 1920;
+      justify-self: center;
+      border: 1px solid #668e7e;
+      border-radius: 1rem;
+      background: var(--deep);
+    }
+
+    footer { padding-block: 1.55rem; }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .8rem 2rem;
+    }
+    .footer-links { flex-wrap: wrap; gap: .65rem 1.15rem; }
+    .footer-note { margin-top: .7rem; color: var(--muted); font-size: .92rem; }
+
+    @media (max-width: 45rem) {
+      .shell { width: min(100% - 2rem, var(--shell)); }
+      .hero-inner, .video-layout, .features { grid-template-columns: 1fr; }
+      .hero-inner { gap: 1.65rem; }
+      .hero-view { max-width: 26rem; }
+      .hero-view img { aspect-ratio: 8 / 7; }
+      .feature {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, .88fr);
+        align-items: stretch;
+      }
+      .feature-copy { align-self: center; }
+      .feature figure { padding: .6rem; border-top: 0; border-left: 1px solid var(--edge); }
+      video { max-height: none; }
+    }
+    @media (max-width: 22rem) {
+      .nav > .mark { width: 100%; }
+      .feature { grid-template-columns: 1fr; }
+      .feature figure { border-left: 0; border-top: 1px solid var(--edge); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip button" href="#main">Skip to content</a>
+  <header class="site-head">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="mark" href="./"><img src="./marketing-icon.png" width="128" height="128" alt="">Jypnee Boss</a>
+      <div class="nav-links">
+        <a href="#gameplay">Gameplay</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="game-title">
+      <div class="shell hero-inner">
+        <div>
+          <p class="platform">Driving &amp; fleet management for iPhone</p>
+          <h1 id="game-title">Jypnee Boss</h1>
+          <p class="hero-line">Drive the barangay.<br>Build your fleet.</p>
+          <p class="intro">Start with a tricycle, pick up riders, and grow a transport business on Philippine-inspired roads.</p>
+          <div class="actions">
+            <a class="button" href="#gameplay">Watch gameplay</a>
+            <a class="route-link" href="#features">Explore the game</a>
+          </div>
+        </div>
+        <figure class="hero-view">
+          <img src="./marketing-drive.webp" width="792" height="1122" alt="An orange jeepney on a barangay road with traffic, passengers, and roadside shops">
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell feature-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">From first fare to full fleet</h2>
+      <p class="section-copy">Take the wheel for a shift, then decide where to put your earnings.</p>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Open new routes</h3>
+            <p>Start in the barangay and unlock more routes across the Philippines.</p>
+          </div>
+          <figure><img src="./marketing-map.webp" width="594" height="1290" loading="lazy" alt="The route map showing the barangay, Highlands, Manila, Iloilo, Cebu, and Davao"></figure>
+        </article>
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Manage your fleet</h3>
+            <p>Hire drivers, assign shifts, service vehicles, and buy or sell rides at the Market.</p>
+          </div>
+          <figure><img src="./marketing-terminal.webp" width="594" height="1290" loading="lazy" alt="The Terminal dispatch panel with Service, Fleet, and Manage Fleet controls"></figure>
+        </article>
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Play Barangay Games</h3>
+            <p>Dodge the guards in Patintero or try other neighborhood classics.</p>
+          </div>
+          <figure><img src="./marketing-patintero.webp" width="594" height="1290" loading="lazy" alt="Players and guards on the Patintero court between barangay shops"></figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-section" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="shell video-layout">
+        <div>
+          <h2 id="gameplay-title">See a shift in action</h2>
+          <p class="section-copy">Watch a drive through town, a passenger pickup, a stop at the Terminal, and a round of Patintero.</p>
+        </div>
+        <video controls playsinline preload="none" poster="./marketing-drive.webp" aria-label="Jypnee Boss gameplay trailer" aria-describedby="gameplay-title">
+          <source src="./marketing-gameplay.mp4" type="video/mp4">
+          <a href="./marketing-gameplay.mp4">Watch the Jypnee Boss gameplay video</a>
+        </video>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell">
+      <div class="footer-inner">
+        <a class="mark" href="./"><img src="./marketing-icon.png" width="128" height="128" alt="">Jypnee Boss</a>
+        <nav aria-label="Footer" class="footer-links">
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+      <p class="footer-note">Game Cash and Workshop Points are fictional and have no real-money value.</p>
+    </div>
+  </footer>
+</body>
+</html>
