@@ -1,5 +1,6 @@
 ---
 title: Jypnee Boss Support
+permalink: /support.html
 ---
 
 # Jypnee Boss Support
