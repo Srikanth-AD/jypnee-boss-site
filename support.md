@@ -1,15 +1,25 @@
 ---
-title: Jypnee Boss Support
+title: Player support
+layout: guide
 permalink: /support.html
 ---
 
-# Jypnee Boss Support
+# Jypnee Boss support
 
-Need help with your fleet, saved progress, or an ad reward? Email [jypneebossgame@gmail.com](mailto:jypneebossgame@gmail.com). Include your game version, iPhone model, and what happened. If a rewarded video finished and the reward didn’t appear, tell us what reward you expected. Keep passwords and payment details out of your message.
+Email [jypneebossgame@gmail.com](mailto:jypneebossgame@gmail.com) with your phone model, game version from Settings and what happened. If an ad reward is missing, include the reward you expected and roughly when you watched the ad. Leave out passwords and payment details.
 
-- **Picking up passengers.** Tap the vehicle to stop inside a marked boarding area. Tap again when you’re ready to drive.
-- **Game Cash and Workshop Points.** The balances are fictional, have no real-money value, and are usable only in Jypnee Boss.
-- **Offline play.** The main game works offline. Ads require an internet connection.
-- **Local progress.** Progress is saved on this device. **Settings → Reset progress** replaces your save with a new game.
+## On the road
 
-[Privacy Policy](./privacy.html)
+- Tap to stop inside a marked pickup area. Tap again to drive.
+- For **Sakay po!**, stop near the waving passenger on their side of the road before another vehicle arrives. You’ll need a free seat.
+- Double-tap to honk. Use Coast to slow down before speed bumps.
+
+## Growing your fleet
+
+Keep one ride for yourself. Send another vehicle on an unlocked route and the game assigns a driver. Use the Market to trade vehicles or exchange Jeepney Coins and Workshop Points. Both are fictional, have no real-world value and cannot be redeemed for money.
+
+## Saves and ads
+
+Progress stays on your device. Reinstalling the game or clearing app storage can erase it. You can play offline. Optional ads require an internet connection. Check Settings for **Ad privacy choices** where available.
+
+[Read the privacy policy](./privacy.html)

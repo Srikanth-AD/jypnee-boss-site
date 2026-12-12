@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#112f30">
-  <meta name="description" content="Start with a tricycle, pick up riders, and build a transport fleet on Philippine-inspired roads in Jypnee Boss for iPhone.">
+  <meta name="description" content="Start with a tricycle, pick up riders, and build a transport fleet on Philippine-inspired roads in Jypnee Boss for iPhone and Android.">
   <meta property="og:title" content="Jypnee Boss">
   <meta property="og:description" content="Drive the barangay. Build your fleet.">
-  <meta property="og:image" content="https://srikanth-ad.github.io/jypnee-boss-site/marketing-drive.webp">
+  <meta property="og:image" content="https://srikanth-ad.github.io/jypnee-boss-site/drive-58.jpg">
   <meta property="og:url" content="https://srikanth-ad.github.io/jypnee-boss-site/">
   <link rel="canonical" href="https://srikanth-ad.github.io/jypnee-boss-site/">
   <link rel="icon" href="./marketing-icon.png" type="image/png">
@@ -115,7 +115,7 @@
     .button:hover { background: #ffe4a0; }
     .route-link { color: var(--cream); font-weight: 650; }
     .hero-view {
-      max-width: 29rem;
+      max-width: 18rem;
       width: 100%;
       justify-self: center;
       padding: .48rem;
@@ -126,8 +126,8 @@
     }
     .hero-view img {
       width: 100%;
-      aspect-ratio: 5 / 6;
-      object-fit: cover;
+      height: auto;
+      object-fit: contain;
       object-position: 50% 48%;
       border-radius: 1.05rem;
     }
@@ -195,8 +195,8 @@
       .shell { width: min(100% - 2rem, var(--shell)); }
       .hero-inner, .video-layout, .features { grid-template-columns: 1fr; }
       .hero-inner { gap: 1.65rem; }
-      .hero-view { max-width: 26rem; }
-      .hero-view img { aspect-ratio: 8 / 7; }
+      .hero-view { max-width: 16rem; }
+      .hero-view img { height: auto; }
       .feature {
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, .88fr);
@@ -214,6 +214,10 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
     }
+    .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.8rem,3vw,2rem);margin-block:2rem}
+    .gallery a{color:var(--gold);font-weight:750;text-align:center}
+    .gallery img{width:100%;height:auto;border-radius:1rem;margin-bottom:.7rem}
+    @media(max-width:45rem){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
 </head>
 <body>
@@ -232,17 +236,17 @@
     <section class="hero" aria-labelledby="game-title">
       <div class="shell hero-inner">
         <div>
-          <p class="platform">Driving &amp; fleet management for iPhone</p>
+          <p class="platform">iPhone &amp; Android · English &amp; Filipino</p>
           <h1 id="game-title">Jypnee Boss</h1>
           <p class="hero-line">Drive the barangay.<br>Build your fleet.</p>
-          <p class="intro">Start with a tricycle, pick up riders, and grow a transport business on Philippine-inspired roads.</p>
+          <p class="intro">Start with one tricycle. Watch for waving riders, pull over for fares and turn your first parking lot into a busy terminal.</p>
           <div class="actions">
-            <a class="button" href="#gameplay">Watch gameplay</a>
-            <a class="route-link" href="#features">Explore the game</a>
+            <a class="button" href="#gameplay">See the screenshots</a>
+            <a class="route-link" href="#features">How to play</a>
           </div>
         </div>
         <figure class="hero-view">
-          <img src="./marketing-drive.webp" width="792" height="1122" alt="An orange jeepney on a barangay road with traffic, passengers, and roadside shops">
+          <img src="./drive-58.jpg" width="1206" height="2622" alt="A jeepney heading past roadside shops in the city">
         </figure>
       </div>
     </section>
@@ -254,37 +258,38 @@
         <article class="feature">
           <div class="feature-copy">
             <h3>Open new routes</h3>
-            <p>Start in the barangay and unlock more routes across the Philippines.</p>
+            <p>Start with the Town Loop. Unlock more routes and open businesses across the islands.</p>
           </div>
-          <figure><img src="./marketing-map.webp" width="594" height="1290" loading="lazy" alt="The route map showing the barangay, Highlands, Manila, Iloilo, Cebu, and Davao"></figure>
+          <figure><img src="./map-58.jpg" width="1206" height="2622" loading="lazy" alt="Map of the Philippines with the starting area and locked routes"></figure>
         </article>
         <article class="feature">
           <div class="feature-copy">
             <h3>Manage your fleet</h3>
-            <p>Hire drivers, assign shifts, service vehicles, and buy or sell rides at the Market.</p>
+            <p>Keep a ride for yourself. Send another on a route and the game assigns a driver. Tap a parked ride for service or upgrades.</p>
           </div>
-          <figure><img src="./marketing-terminal.webp" width="594" height="1290" loading="lazy" alt="The Terminal dispatch panel with Service, Fleet, and Manage Fleet controls"></figure>
+          <figure><img src="./fleet-58.jpg" width="1206" height="2622" loading="lazy" alt="Vehicle details with Drive, Service and Upgrades actions"></figure>
         </article>
         <article class="feature">
           <div class="feature-copy">
             <h3>Play Barangay Games</h3>
-            <p>Dodge the guards in Patintero or try other neighborhood classics.</p>
+            <p>Dodge the guards in Patintero or try your footwork in Sipa between shifts.</p>
           </div>
-          <figure><img src="./marketing-patintero.webp" width="594" height="1290" loading="lazy" alt="Players and guards on the Patintero court between barangay shops"></figure>
+          <figure><img src="./court-58.jpg" width="1080" height="2160" loading="lazy" alt="A player facing three guards on the Patintero court"></figure>
         </article>
       </div>
     </section>
 
     <section class="video-section" id="gameplay" aria-labelledby="gameplay-title">
-      <div class="shell video-layout">
-        <div>
-          <h2 id="gameplay-title">See a shift in action</h2>
-          <p class="section-copy">Watch a drive through town, a passenger pickup, a stop at the Terminal, and a round of Patintero.</p>
+      <div class="shell">
+        <h2 id="gameplay-title">On the road and back at base</h2>
+        <p class="section-copy">Take a two-minute shift, then check on your drivers. Trade vehicles at the Market or exchange Jeepney Coins and Workshop Points. Each exchange raises the cost of the next one.</p>
+        <div class="gallery">
+<a href="./coast-58.jpg"><img loading="lazy" src="./coast-58.jpg" alt="A jeepney driving along a palm-lined beach">Coastal route</a>
+<a href="./terminal-58.jpg"><img loading="lazy" src="./terminal-58.jpg" alt="A stacked vehicle terminal on the local map">Terminal</a>
+<a href="./sale-58.jpg"><img loading="lazy" src="./sale-58.jpg" alt="A vehicle sale offer in Jeepney Coins">Market</a>
+<a href="./night-58.jpg"><img loading="lazy" src="./night-58.jpg" alt="A jeepney using headlights at night">Night shift</a>
         </div>
-        <video controls playsinline preload="none" poster="./marketing-drive.webp" aria-label="Jypnee Boss gameplay trailer" aria-describedby="gameplay-title">
-          <source src="./marketing-gameplay.mp4" type="video/mp4">
-          <a href="./marketing-gameplay.mp4">Watch the Jypnee Boss gameplay video</a>
-        </video>
+        <p class="section-copy">Screens from iPhone and Android. Play offline without an account. Banner ads and optional rewarded videos require a connection.</p>
       </div>
     </section>
   </main>
@@ -297,7 +302,7 @@
           <a href="./privacy.html">Privacy Policy</a>
         </nav>
       </div>
-      <p class="footer-note">Game Cash and Workshop Points are fictional and have no real-money value.</p>
+      <p class="footer-note">Jeepney Coins and Workshop Points are fictional and have no real-money value.</p>
     </div>
   </footer>
 </body>
