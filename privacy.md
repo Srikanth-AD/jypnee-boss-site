@@ -6,40 +6,44 @@ permalink: /privacy.html
 
 # Jypnee Boss Privacy Policy
 
-**Effective December 12, 2026**
+**Last updated December 14, 2026**
 
-This policy covers Jypnee Boss on iPhone and Android, our website and player support. The developer listed for Jypnee Boss on the App Store or Google Play publishes the game. Contact us at [jypneebossgame@gmail.com](mailto:jypneebossgame@gmail.com).
+Jypnee Boss is a driving and fleet game for players aged 13 and older in the United States, Canada and the Philippines. You can play without creating a Jypnee Boss account or giving us your name, email address or birthday. The developer named on the game’s store page publishes the game. Write to [jypneebossgame@gmail.com](mailto:jypneebossgame@gmail.com) with privacy questions.
 
-## Your game and your device
+## When you open the game
 
-You can play offline without signing in. Your device stores progress, fleet details, preferences and save times. The iPhone version also keeps a local recovery copy. We do not receive your saved game or sync it between devices.
+The game checks whether you can play. Apple or Google Play may ask you or a parent or guardian to confirm your age range or permission. The game uses the store’s response for access and required protections. It keeps the response in memory for that session and checks again when needed. The game does not send the response to advertisers or analytics services. The stores handle their own checks under [Apple’s privacy policy](https://www.apple.com/legal/privacy/en-ww/) and [Google’s privacy policy](https://policies.google.com/privacy).
 
-Jeepney Coins and Workshop Points are for play only. They have no real-world value and cannot be redeemed for money or prizes.
+The game also asks you to choose an age range. Your phone saves the option you select and the version of the question. The choices are under 13, 13, 14–17 and 18 or older. The game uses your answer to decide whether you can play and, on Android, whether the game can show ads. It does not send your saved answer to our servers. It can ask again if the rules change. If you are under 13 or a required approval is missing, you cannot start the game. If you made a mistake, contact support. Please do not send identity documents.
 
-To clear local progress, use **Settings → Reset progress** on iPhone or clear the app’s storage in Android settings. You can also delete the app and its data. Manage device backups separately. Removing a save does not delete information previously processed by an ad provider or sent to support.
+## What stays on your phone
 
-## Ads and your choices
+Your game progress, vehicles, settings and save times stay on your device. The iPhone game keeps a local recovery copy. We do not run a game account service or sync your progress between devices. Resetting progress does not change your saved age group. You can remove local app data through the device’s app settings or by deleting the app and its data. Device backups may have separate settings.
 
-The ad-supported game uses Google AdMob for banners and optional rewarded ads. It requests non-personalized ads. Watching a rewarded ad is optional. You can keep playing without watching one.
+Jeepney Coins and Workshop Points are game items used only in Jypnee Boss.
 
-Non-personalized ads still involve data processing. Google and its advertising partners may collect or share your IP address, approximate location inferred from it, device or app identifiers, device information, ad impressions, taps, video views, crash logs and performance data. They use this information to deliver and measure ads, limit repetition, prevent fraud, protect services and diagnose problems. Google may use local storage and similar technologies. The game does not request precise location access. We have not added Firebase Analytics or Google Analytics to the game.
+## iPhone
 
-Google’s User Messaging Platform helps manage privacy choices. Where available, open **Settings → Ad privacy choices** to review or change your choices, including applicable opt-outs. Some processing for ad delivery, measurement and security may continue. See [how Google uses information from apps](https://policies.google.com/technologies/partner-sites), [Google’s Privacy Policy](https://policies.google.com/privacy) and [Google’s retention practices](https://policies.google.com/technologies/retention).
+All eligible players get the full game without ads. The iPhone app has no advertising SDK, does not track you across other companies’ apps or websites and does not request tracking permission. The App Store handles updates. The game does not contact our website automatically.
 
-## Website and update checks
+## Android ads and privacy choices
 
-GitHub Pages hosts this website. The iPhone app also checks a version file on this site to see whether an update is available. GitHub receives network requests and logs IP addresses for security. We do not add advertising or analytics scripts to this site. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+If you are 13–17, you can play the full game without ads. The game does not start Google AdMob or Google’s ad consent service for you. Your phone does not send your age choice to Google for advertising. Required store checks still apply.
 
-## Support and privacy requests
+For eligible Android players 18 and older, Jypnee Boss requests only non-personalized ads through Google AdMob where available. The app does not send the store’s age response to Google AdMob. An ad can depend on context, such as the app or a general location inferred from your internet connection. You can keep playing if ads are unavailable. Watching a video for an in-game reward is optional.
 
-If you contact us, we receive your email address, message and any attachments. We use them to respond, investigate problems and handle privacy requests. We use Gmail, restrict mailbox access and keep correspondence only as long as needed to resolve the request or meet recordkeeping obligations. Please leave passwords, payment details and unrelated personal information out of screenshots.
+When advertising is enabled, non-personalized ads still use data. Google and its advertising partners may process IP addresses, approximate location, app and device identifiers, device information, ad views and taps, interactions, crash reports and performance data. These help deliver ads, limit repetition, report results, detect fraud and diagnose problems. Google may use local storage. Jypnee Boss does not request precise location or include Firebase Analytics, Google Analytics or Crashlytics.
 
-Email [jypneebossgame@gmail.com](mailto:jypneebossgame@gmail.com) to request access, correction or deletion of information we hold. We may ask for details to verify your request. Depending on where you live, you may also have rights to withdraw consent, object to processing, request a copy or contact a privacy regulator. For data Google controls, see [Google’s privacy controls](https://myaccount.google.com/data-and-privacy).
+Where available, open **Settings → Ad privacy choices** to review or change your choices. Google’s consent service may show a privacy message based on the rules that apply to you. See [how Google uses information from apps](https://policies.google.com/technologies/partner-sites), [Google’s privacy controls](https://myaccount.google.com/data-and-privacy) and [Google’s retention practices](https://policies.google.com/technologies/retention).
 
-## Younger players
+## Visiting our website
 
-Jypnee Boss is intended for players aged 13 and older. If you believe a child under 13 has sent us personal information, contact us so we can investigate and delete it as appropriate.
+GitHub Pages hosts our site. When you open the website, including through the privacy link, your browser sends a request to GitHub. GitHub receives these requests and logs IP addresses for security. We do not add advertising or analytics scripts to our site. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-## Changes to this policy
+## Support and your choices
 
-We’ll update this page and its effective date when our privacy practices change.
+If you email us, we receive your address, message and any files you include. We use Gmail to respond, resolve problems and handle privacy requests. We keep messages only as long as needed for those purposes or to meet legal obligations. Please remove private details from screenshots.
+
+You or your parent or guardian can [email us](mailto:jypneebossgame@gmail.com) to ask about your data or request access, correction or deletion. Tell us if you believe a child under 13 sent personal information. We may need to confirm who is making the request. Additional rights may apply where you live, including withdrawing consent, objecting to certain uses or contacting your local privacy regulator. Removing the game does not delete information already processed by Google or sent to support.
+
+We’ll update this page and its effective date if our privacy practices change.
